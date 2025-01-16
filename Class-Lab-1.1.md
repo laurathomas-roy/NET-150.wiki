@@ -12,4 +12,4 @@ Some important commands from this lab:
 
 I didn't seem to run into any problems during this lab, except for a classmate's VM not working properly. This caused an issue when I tried to ping their IP, as my VM could not make a connection. I tried a connection with another classmate, however, and it worked completely fine.
 
-![VM Not Working](https://github.com/user-attachments/assets/1d7540ed-bd14-4d17-bac2-3a94de31bb95)
+![image](https://github.com/user-attachments/assets/d5188a0e-9133-4b47-8681-9db9f5042c1a)
