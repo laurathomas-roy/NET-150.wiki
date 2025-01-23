@@ -19,3 +19,20 @@
 Example of OSI mnemonic: All Pros Search Top Notch Donut Places
 
 ![OSI Model](https://github.com/user-attachments/assets/055d53bd-5983-4557-9031-c0d9b91b9432)
+
+Protecting your home network is vital. Some basic measures include:
+- **change default factory passwords**
+
+The default passwords are set at the factory, and are known to the public. This creates a risk of having your settings changed unwillingly.
+- **change default SSID**
+
+The SSID identifies the network used by the router/access point. Changing it often prevents adversaries from accessing your home network.
+- **turn on encryption**
+
+Includes WEP, WPA, and WPA2. These have their own pros and cons each, but they will prevent data interception.
+- **turn off SSID broadcast**
+
+Having this on allows the network to be easily identifiable and available. Adversaries can potentially gain access this way, so turning it off prevents this. 
+- **enable MAC address filtering (MAC filtering)**
+
+When enabled, only specific wireless devices with specific MAC addresses can access the network.
