@@ -4,6 +4,7 @@ In this lab, we observed the traffic across our LAN through Wireshark. We sent p
 
 ## Important Commands and Vocabulary
 - **Wireshark**: free/open-source network analyzer, captures/analyzes network traffic
+- **MAC address**: unique identifier for a device on a network, consists of a 12-digit hex number, physically attached to NIC
 - **ARP (Address Resolution Protocol)**: translates IP addresses into MAC addresses
 - **ipconfig /all**: displays info about all the network interfaces
 - **default gateway**: primary access point in a network that allows devices to connect to other networks (ex. router)
@@ -13,7 +14,7 @@ In this lab, we observed the traffic across our LAN through Wireshark. We sent p
 ## Lab Procedure
 The first step of this lab was to ping my default gateway. Firstly, I used the command **ipconfig /all** to show me the information about all network interfaces. I recorded the IP address of my default gateway from the results of this. Next, I opened Wireshark and started a capture of the Ethernet interface. While capturing, I went back to the command prompt and pinged my default gateway (ping x.x.x.x). This ping would be captured by Wireshark and I will be able to analyze it. Once done pinging, I stopped the Wireshark capture. 
 
-Within this capture I was looking for the ICMP Ping Request/Response packets. I was able to find this easily by sorting the protocols by name and scrolling until I found the correct one. My request and response packets looked as such:
+Within this capture I was looking for the ICMP Ping Request/Response packets. I was able to find this easily by sorting the protocols by name and scrolling until I found the correct one. Once I clicked on the packet, a prompt appeared below giving details/analyses of what was happening. Here, I found the source and destination information. My request and response packets looked as such:
 
 ![request and response packet](https://github.com/user-attachments/assets/6e0caedc-75b1-44cf-ac67-a74f9061ae8b)
 
