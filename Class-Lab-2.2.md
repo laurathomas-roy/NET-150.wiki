@@ -32,8 +32,8 @@ Interestingly, the source MAC address is the same for both request packets. As w
 
 
 ## Problems/Troubleshooting
-One problem I ran into was not understanding what NIC was. This is not a term I have been previously familiar with, so it took a bit of research to know what I was looking for. I however was able to understand it after a bit of digging. Another problem I had was not understanding how the packets were being sent/received initially, so I wasn't sure which MAC addresses were my workstation's NIC and which were the default gateway. After a bit of thought and consideration about what was really happening, it made sense and felt like a very simple answer.
+One problem I ran into was not understanding what a NIC was. This is not a term I have been previously familiar with, so it took a bit of research to know what I was looking for. I however was able to understand it after a bit of digging, and it made it much easier to know what to look for in the lab. Another problem I had was not understanding how the packets were being sent/received initially, so I wasn't sure which MAC addresses were my workstation's NIC and which were the default gateway. After a bit of thought and consideration about what was really happening, it made sense and felt like a very simple answer.
 
 ## Questions
-- I did lots on research on NIC, but I still don't understand it completely. Are the MAC addresses for my workstation itself and my workstation's NIC different? Or are they the same thing?
+- I did lots on research on NICs, but I still don't understand it completely. Are the MAC addresses for my workstation itself and my workstation's NIC different? Or are they the same thing?
 - What were all of the other protocols doing within Wireshark while I was capturing? Are they background processes, or were they related to me using the command prompt to ping?
