@@ -20,6 +20,8 @@
 * **arp -a**: allows you to view ARP cache contents in cmd prompt
 * **Frame (of data)**: bottom layer of data, is what is transferred over the network, similar to packet
 
+![{OSI Model}](https://github.com/user-attachments/assets/47d86e60-f50a-4c60-8966-6244bf3e6352)
+
 ## Most Important Takeaways
 ### **Hubs vs. Switches**
 * Hubs are on Physical Layer, Switches on Transport Layer
