@@ -1,8 +1,10 @@
-# Observing LAN Activity
+# ARP Observation
 ### Lab Overview
-In this lab, we 
+In this lab, we observed ARP operations and how MAC and IP addresses interoperate.
+
 ## Important Commands and Vocabulary
-- **...**
+- **ARP (Address Resolution Protocol):**
+- **arp -d:** clears arp cache
 
 ## Lab Procedure
 
