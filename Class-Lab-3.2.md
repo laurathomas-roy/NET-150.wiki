@@ -19,6 +19,8 @@ Part two of the lab was to ping a partner and get their IP address. I am pinging
 
 The last step was to capture both sides of this ping request. Running Wireshark on both PCs, I pinged my Kali VM from my Win10 VM. On my workstation, the source MAC address is 00:50:56:a1:d9:9f and the destination is 00:50:56:a1:c7:4f. On my Kali workstation (aka my “partner”), the source MAC address is the same. This is because my Win10 is the one who pinged the Kali VM, and that request is exactly the same on both captures. 
 
+![ICMP packets](https://github.com/user-attachments/assets/8d650352-3c8b-4a53-9ace-c504485c272a)
+
 I believe that the packets sent are the same because the ping request and replies were sent from my Win10 VM and received from my Kali VM, and this interaction wouldn’t change the source and destination MAC addresses. The same packets are being sent and received, as the ICMP packets are responsible for monitoring network operation.
 
 **This concludes the work for this lab!**
