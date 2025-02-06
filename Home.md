@@ -7,6 +7,9 @@ This is my Wiki for NET-150!
 * [[Class Lab 2.2]]
 * [[Class Lab 3.1]]
 * [[Class Lab 3.2]]
+* [[Class Lab 4.1]]
+* [[Class Lab 4.2]]
+* [[Class Lab 4.3]]
 
 ## Readings
 * [[C1: Intro to Computer Networks]]
