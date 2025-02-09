@@ -39,6 +39,10 @@ After making these pings between all of the PCs, the MAC address table has chang
 
 ![MAC table](https://github.com/user-attachments/assets/7acdc489-550b-4a80-9dcb-351a6617ebfc)
 
+The **arp -a** command results also changed:
+
+![arp -a works](https://github.com/user-attachments/assets/08a4ad6a-f101-4981-9bdf-ff1c51a7cb35)
+
 **This concludes the work for this lab!**
 
 ## Problems/Troubleshooting
