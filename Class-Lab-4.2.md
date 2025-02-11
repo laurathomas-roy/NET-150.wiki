@@ -29,20 +29,34 @@ A default gateway is a device that acts as the exit point for local area network
 
 ![default gateways](https://github.com/user-attachments/assets/3cf595f1-a815-41aa-8b0d-771d219d9e4d)
 
-My next step is to set the interface that each PC is connected to on the multilayer switch
+My next step is to set the interface that each PC is connected to on the multilayer switch to match the gateway IP we just defined, since this switch also has layer 3 routing capabilities and will serve as the gateway for all three machines. To do this, I clicked Multilayer Switch > Config > FastEthernet0/(1-3). The interfaces will be assigned as such:
 
-How do you set the gateway address on a workstation in Packet Tracer?
+![interfaces](https://github.com/user-attachments/assets/ae955387-a887-49cd-b669-5666425ee9c5)
 
-How do you set the IP and subnet mask on different interfaces of a multilayer switch?
+> Because each port is a distinct interface, they have to be all be given their own address!
 
-How do you enter simulation mode in Packet Tracer?
+This is all I have to do for configuration. I can now try to ping PC1/2 from PC0. I know it works because the pings succeed after one failed packet! 
+> the fail comes from not having ARP table information and the fact that it's how Packet Tracer works.
 
-How do you set which types of packets you want to see in Simulation Mode?
+![successful pings](https://github.com/user-attachments/assets/08aca092-bc2c-4a15-bac6-4263bfe4ddea)
+
+This next part of the lab deals with Packet Tracer's Simulation Mode. I click "Simulation" in the bottom right corner, and the panel will appear. I only want to see ICMP, so I clicked "Edit Filters" and unselected everything else. 
+
+Now, I pinged PC1 from PC0, and I was able to see this happen in the simulation window. The source and destination MAC addresses of the packet as it arrives at the switch are shown below:
+
+![switch arrival](https://github.com/user-attachments/assets/b3bb5291-3a93-4bb4-ae23-e6d00d70714c)
+
+The source and destination MAC addresses of the packet as it leaves the switch:
+
+![switch departure](https://github.com/user-attachments/assets/0cca706d-9abe-49ad-b46a-ddd2138af765)
+
+The destination MAC of the packet arriving at the switch matches the source MAC of the packet leaving the switch because the switch flips them when forwarding the packet further. This is due to how switches forward packets along, looking MAC addresses up in its table, finding the correct port, and then sending the packet to the port using the source MAC as the new destination MAC. 
 
 **This concludes the work for this lab!**
 
 ## Problems/Troubleshooting
-- 
+- I ran into the problem of getting confused on which tab was for which part of the assignment, and I kept getting turned around. I made sure I looked at the images given in the lab, as well as read the lab thoroughly, and I was able to correctly assign everything.
+- I kept getting confused by the source and destination MAC addresses in the Simulation Mode portion of this lab and it made it difficult for me to visualize what was happening. To fix this, I found a specific string in the MAC addresses and memorized it, so I could look at it and know which was which.
 
 ## Questions
-- 
+- What other differences are there in multilayer switches as opposed to regular switches? Which is better to use practically?
