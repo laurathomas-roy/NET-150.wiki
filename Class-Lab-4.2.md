@@ -1,10 +1,8 @@
 # Simple Routing Lab
 ### Lab Overview
-In this lab, we 
+In this lab, we worked more in Packet Tracer with Multilayer Switches and explored the Simulation Mode.
 
 ## Important Commands and Vocabulary
-### Commands
-- **
 ### Vocabulary
 - **subnet mask**: number that identifies the network and host parts of an IP address
 - **default gateway**: router that allows devices to access other networks, first path that information takes when a device doesn't know where to go
