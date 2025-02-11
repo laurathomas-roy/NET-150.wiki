@@ -58,3 +58,4 @@ I turned it back on after a few seconds, and fast-forwarded to get the network l
 
 ## Questions
 - Are there ways to configure the websites directed to differently? Could I make the server IP direct me somewhere else instead?
+- What would happen if I put the two devices on the same subnet instead of different ones? Would anything change?
