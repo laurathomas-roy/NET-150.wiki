@@ -6,6 +6,7 @@ In this lab, we worked with a three-LAN network, as well as explored how Packet 
 ### Vocabulary
 - **Router-PT-Empty**: has ten slots for mounting interfaces, creates network architectures by adding network interfaces to the architecture
 - **PT-ROUTER-NM-1CFE Module**: Fast Ethernet network module that can be used in routers to connect to switches, ideal for wide range of LAN applications, autosensing 10/100BaseTX or 100BaseFX Ethernet
+- **Packet Sniffer**: monitors and analyzes network traffic, can be hardware or software, captures data packets travelling between devices
 
 ## Lab Procedure
 
