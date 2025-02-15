@@ -1,10 +1,8 @@
 # Routing Lab
 ### Lab Overview
-In this lab, we 
+In this lab, we worked with a three-LAN network, as well as explored how Packet Sniffers work.
 
 ## Important Commands and Vocabulary
-### Commands
-- **
 ### Vocabulary
 - **Router-PT-Empty**: has ten slots for mounting interfaces, creates network architectures by adding network interfaces to the architecture
 - **PT-ROUTER-NM-1CFE Module**: Fast Ethernet network module that can be used in routers to connect to switches, ideal for wide range of LAN applications, autosensing 10/100BaseTX or 100BaseFX Ethernet
