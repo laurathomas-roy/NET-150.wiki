@@ -12,6 +12,7 @@ This is my Wiki for NET-150!
 * [[Class Lab 4.3]]
 * [[Class Lab 5.1]]
 
-## Readings
+## Readings/Notes
 * [[C1: Intro to Computer Networks]]
 * [[C5: Interconnecting the LANs]]
+* [[Subnetting Notes]]
