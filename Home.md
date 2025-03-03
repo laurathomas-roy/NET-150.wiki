@@ -17,3 +17,4 @@ This is my Wiki for NET-150!
 * [[C1: Intro to Computer Networks]]
 * [[C5: Interconnecting the LANs]]
 * [[Subnetting Notes]]
+* [[Midterm Notes]]
