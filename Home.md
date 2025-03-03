@@ -18,3 +18,7 @@ This is my Wiki for NET-150!
 * [[C5: Interconnecting the LANs]]
 * [[Subnetting Notes]]
 * [[Midterm Notes]]
+
+## Final Project
+* [[Milestone One: Initial Research Phase]]
+* [[Milestone Two: Outline]]
