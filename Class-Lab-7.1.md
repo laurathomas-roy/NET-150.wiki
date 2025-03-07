@@ -1,13 +1,11 @@
 # VLSM Lab
 ### Lab Overview
-In this lab, we
+In this lab, we both wrote out our own subnets for a multiple-router network, as well as implemented these plans into a Packet Tracer document.
 
 ## Important Commands and Vocabulary
-### Vocabulary
-- **
 
 ### Commands 
-- **
+- **version 2**: necessary to use in CLI for RIP v2 to be selected (won't work without it)
 
 ## Lab Procedure
 
@@ -54,9 +52,19 @@ The Packet Tracer portion of this lab was a lot more difficult, simply due to th
 
 **Mumbai Router**:
 
+![image](https://github.com/user-attachments/assets/f7f9d50c-f59d-480f-b7b9-6723fe5ca6fc)
 
+> engineering
 
+![image](https://github.com/user-attachments/assets/214af389-3086-4912-8f83-0979d4f79985)
 
+> manufacturing
+
+- I used the network chart to assign the IP addresses of each device, using the router interface as the Default Gateway. I also make sure the Subnet Mask is correct and correlates properly with my chart.
+
+- Set RIP to v2 in CLI by typing **version 2**
+
+- Use the NA/unused subnet as the point-to-point connection between routers
 
 **This concludes the work for this lab!**
 
