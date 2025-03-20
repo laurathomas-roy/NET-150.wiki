@@ -23,6 +23,8 @@ In this lab, we
 
 ![R3 show routes](https://github.com/user-attachments/assets/018b3326-c0a7-49dc-b2cb-3d5a1e875611)
 
+![R3 static UI](https://github.com/user-attachments/assets/e3549957-2110-45cb-a348-72db35cd80ce)
+
 
 **This concludes the work for this lab!**
 
