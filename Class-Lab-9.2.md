@@ -15,5 +15,5 @@
 When SalesWest1 tries to ping SalesEast, it tries to send packets to the address. It compares its subnet mask with its subnet mask to see if they are on the same network. In this case, they are not, so it knows it must send the packets to the default gateway to send it out of the local network. Next, the packet gets sent to the East router to be sent. The East router checks the routing table to see if it knows how to forward the packets. However, since the two routers are not connected, the router does not know where to send the packets, leading to the packets not being sent and an error message is received.
 
 
-Include entry for "Static Routing" on Edge Routers
-Include any issues/troubleshooting steps
+- Include entry for "Static Routing" on Edge Routers
+- Include any issues/troubleshooting steps
