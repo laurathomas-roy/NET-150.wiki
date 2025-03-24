@@ -15,6 +15,7 @@ This is my Wiki for NET-150!
 * [[Class Lab 3.1]]
 * [[Class Lab 3.2]]
 * [[C5: Interconnecting the LANs]]
+* [[Chapter 5 Questions]]
 
 ## Module 4- Interconnecting LANs
 * [[Class Lab 4.1]]
