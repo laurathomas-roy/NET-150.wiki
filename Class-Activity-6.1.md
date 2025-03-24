@@ -1,7 +1,8 @@
 ## Class Activity 6.1
 
 **IP address:** 192.168.1.102
-**Subnet Mask:**255.255.255.0
+
+**Subnet Mask:** 255.255.255.0
 
 ![ipconfig](https://github.com/user-attachments/assets/9d201be4-a473-44eb-94da-5218b596c8c4)
 
