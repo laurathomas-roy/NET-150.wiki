@@ -37,11 +37,11 @@ This is my Wiki for NET-150!
 * [[Subnetting Notes]]
 
 ## Module 9 - Static Routing
-* [[Class Lab 9.1]]
-* [[Class Lab 9.2]]
+* [[Class Lab 9.1]] not done
+* [[Class Lab 9.2]] not done
 
 ## Module 10 - Dynamic Routing
-* [[Class Lab 10.1]]
+* [[Class Lab 10.1]] not done
 * [[Dynamic Routing Review]]
 
 ## Final Project
