@@ -41,7 +41,7 @@ This is my Wiki for NET-150!
 * [[Class Lab 9.2]] not done
 
 ## Module 10 - Dynamic Routing
-* [[Class Lab 10.1]] not done
+* [[Class Lab 10.1]]
 * [[Dynamic Routing Review]]
 
 ## Final Project
