@@ -56,10 +56,7 @@ With everything configured, I could now test by pinging. I successfully pinged b
 
 **This concludes the work for this lab!**
 
-
 ## Problems/Troubleshooting
-- 
-
-## Questions
-- 
+- Same as the previous lab, I ran into issues figuring what the static routes should look like. I used what I did in 9.1 to help me, as well as some research online. After trial and error, I figured it out, successfully configuring static routing!
+- I sometimes got the subnet masks confused, since I had used different CIDRs for each subnet. To make the process less confusing, however, I kept the chart I made next to me on a separate monitor throughout the lab.
 
