@@ -44,6 +44,15 @@ This is my Wiki for NET-150!
 * [[Class Lab 10.1]]
 * [[Dynamic Routing Review]]
 
+## Module 11 - VLANs
+* [[Class Lab 11.1]]
+* [[Class Lab 11.2]]
+* [[VLAN homework]]
+
+## Module 12 - WLANs
+* [[Class Lab 12.2]]
+
 ## Final Project
 * [[Milestone One: Initial Research Phase]]
 * [[Milestone Two: Outline]]
+* [[Rough Draft: Final Project]]
