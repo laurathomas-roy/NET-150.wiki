@@ -83,15 +83,3 @@ open packet tracer and create 2 VLANs with two PCs and appropriate IP addresses 
 two different LANs using two different IPs
 
 show successful pings between alike groups, unsuccessful pings between non-alike groups
-
-*
-
-
-
-*
-
-
-
-*
-
-
