@@ -83,6 +83,8 @@ Now, I should have connectivity! My next step here is simply verify Laptop1's wi
 The last step of configuration is to replicate what I did on Laptop1 on Laptop2 and Laptop3.
 
 
+
+
 **This concludes the work for this lab!**
 
 
