@@ -27,7 +27,27 @@ Using these, I can begin configuring a wireless router (WR).
 ![wr gui](https://github.com/user-attachments/assets/f6d0ad30-4bd3-4a62-9ffe-71c28ceb94c5)
 
 Now, we want to configure the network setup.
-- scroll down to Network Setup > Router IP > set IP address to the WR's LAN address and subnet mask (
+- scroll down to Network Setup > Router IP > set IP address to the WR's LAN address and subnet mask (192.168.0.100)
+- enable the DHCP server
+- scroll to the bottom and save settings
+
+![wr gui2](https://github.com/user-attachments/assets/ad67835c-1a62-4dfe-93b9-b91130c0deeb)
+
+The last step in the WR configuration is to configure wireless access and security.
+- at the top of the WR gui window, select Wireless and set the Network Mode to Wireless-N Only
+- set the SSID to what I would like to call my network (I made mine Office)
+- disable SSID Broadcast > save settings
+
+![wr gui3](https://github.com/user-attachments/assets/dbabfcd9-b2c3-4110-be64-701e47b255e0)
+
+- select Wireless Security from the top of the WR gui window
+- change Security Mode from Disabled to WPA2 Personal
+- make a passphrase! mine is chocolate:)
+- save settings!
+
+![wr gui4](https://github.com/user-attachments/assets/bc9af541-18cd-47f8-bcb4-dba9acedf242)
+
+The Wireless Router has now been properly configured. Now, it's time to configure a Wireless Client!
 
 **This concludes the work for this lab!**
 
