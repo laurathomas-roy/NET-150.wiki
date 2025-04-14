@@ -45,8 +45,8 @@ This is my Wiki for NET-150!
 * [[Dynamic Routing Review]]
 
 ## Module 11 - VLANs
-* [[Class Lab 11.1]]
-* [[Class Lab 11.2]]
+* [[Class Lab 11.1]] !
+* [[Class Lab 11.2]] !
 * [[VLAN homework]]
 * [[Quiz 2 Study Guide]]
 
