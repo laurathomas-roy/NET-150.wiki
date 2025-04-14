@@ -82,15 +82,30 @@ Now, I should have connectivity! My next step here is simply verify Laptop1's wi
 
 The last step of configuration is to replicate what I did on Laptop1 on Laptop2 and Laptop3.
 
+![connected laptops](https://github.com/user-attachments/assets/af492b3f-7d26-458b-9068-25c663baaf3a)
 
+Done! The last part is to connect to the Wired Router and the Web Server!
 
+Firstly, I need to configure the Wired Router with the correct IP addresses per the table.
+- connect wired router to wireless router using crossover cable and correct ports
+> wired router -> wireless router == Fa0/1 -> Internet
+- connect wired router to web server using crossover cable and correct ports
+> web server -> wired router == Fa0 -> Fa0/0
+
+![wired doc](https://github.com/user-attachments/assets/1cb2a4ad-2c97-494a-b0ab-0f5e51f57b7e)
+
+Everything is properly connected now and I can attempt to connect to the Web Server through the Web Browser on the laptops!
+
+![lap2 working](https://github.com/user-attachments/assets/4d9f43f6-7b61-4cb7-b849-53b18026f9b3)
+
+![lap3 working](https://github.com/user-attachments/assets/a86d8b1a-d971-4afd-ac29-a3c2cf832344)
+
+It works! Yay!!!
 
 **This concludes the work for this lab!**
 
-
-
 ## Problems/Troubleshooting
-- 
+- I was confused nearing the end of this lab as I didn't necessarily know what ports to connect the routers to. With some trial and error though, I realized I needed to connect the routers using the Internet port (for the wireless router), as well as turn on my interfaces. It worked eventually!
 
 ## Questions
-- 
+- How do I make my own website in packet tracer like the one that was made for our deliverable?
