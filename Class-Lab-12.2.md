@@ -49,6 +49,36 @@ The last step in the WR configuration is to configure wireless access and securi
 
 The Wireless Router has now been properly configured. Now, it's time to configure a Wireless Client!
 
+The first step of this is to configure Laptop1 for wireless connectivity.
+> b/c SSID broadcast is disabled, Laptop1 must be manually configured with the proper SSID and passphrase to establish a connection to the router!
+
+- click Laptop1 > Desktop > PC Wireless > Profiles tab > New
+- name the new profile "Wireless Access"
+
+![desktop lap1](https://github.com/user-attachments/assets/6ff9339c-5815-49ab-91ec-f61b7dca4bea)
+
+![new profile lap1](https://github.com/user-attachments/assets/c23b2eea-2274-4726-b7c6-4c22357df644)
+
+- on the next screen, select Advanced Setup (leave Infrastructure Mode on)
+- manually enter the SSID of the network on Wireless Network Name > next
+
+![profile lap1](https://github.com/user-attachments/assets/a2e7625e-c452-45a0-8984-2086dfce9297)
+
+- keep Obtain network settings automatically (DHCP) selected > next
+- on Wireless Security, select WPA2-Personal as the encryption method > next
+- enter my pre-shared key (chocolate) > next
+- save > Connect to Network
+
+Now, I should have connectivity! My next step here is simply verify Laptop1's wireless connectivity and IP addressing configuration. 
+
+- as shown, the signal strength and link quality indicators ensure that there is a strong signal.
+- by clicking More Information, I can see details of my connection, including IP addressing info.
+
+![lap1 connectivity](https://github.com/user-attachments/assets/d91e1dc1-99cc-40f1-9443-520fdd0be444)
+
+![more info lap1](https://github.com/user-attachments/assets/5dc4562f-46d4-460d-97d3-f2f2f103fd76)
+
+
 **This concludes the work for this lab!**
 
 
