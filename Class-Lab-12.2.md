@@ -78,6 +78,10 @@ Now, I should have connectivity! My next step here is simply verify Laptop1's wi
 
 ![more info lap1](https://github.com/user-attachments/assets/5dc4562f-46d4-460d-97d3-f2f2f103fd76)
 
+- I can now close this window.
+
+The last step of configuration is to replicate what I did on Laptop1 on Laptop2 and Laptop3.
+
 
 **This concludes the work for this lab!**
 
