@@ -52,3 +52,13 @@
 23. create network in packet tracer
 - three routers
 - show successful ping and network
+
+24. continue network
+- add a switch to routers 0 and 2
+- 2 PCs to each switch
+- config PCs with proper IP info 
+
+25. new packet tracer file
+- VLAN 10 (sales), VLAN 20 (mktg)
+- 4 sales 4 mktg PCs
+- configure switchports so only areas can ping one another
