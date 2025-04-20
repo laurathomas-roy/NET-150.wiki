@@ -51,7 +51,7 @@ This is my Wiki for NET-150!
 * [[Quiz 2 Study Guide]]
 
 ## Module 12 - WLANs
-* [[Class Lab 12.2]]
+* [[Class Lab 12.2]] !
 
 ## Module 13 - Network Security
 * [[Class Lab 14.1]]
