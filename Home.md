@@ -53,6 +53,9 @@ This is my Wiki for NET-150!
 ## Module 12 - WLANs
 * [[Class Lab 12.2]]
 
+## Module 13 - Network Security
+* [[Class Lab 14.1]]
+
 ## Final Project
 * [[Milestone One: Initial Research Phase]]
 * [[Milestone Two: Outline]]
