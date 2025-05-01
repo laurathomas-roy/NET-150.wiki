@@ -59,7 +59,4 @@ This is my Wiki for NET-150!
 ## Final Project
 * [[Milestone One: Initial Research Phase]]
 * [[Milestone Two: Outline]]
-* [[Rough Draft: Final Project]]
-
-
 * [[final exam notes]]
